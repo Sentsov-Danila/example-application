@@ -1,0 +1,26 @@
+[2025-08-12 12:50:17] [INFO] [s.w.s.OrderEventListener.processOrderEvent:33] - Received order event: {"orderCode":"ORDER_CREATED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:17] [INFO] [s.w.s.i.OrderService.createOrders:70] - Order saved for product: 724626964, stock reduced from 765 to 764
+[2025-08-12 12:50:17] [INFO] [s.w.s.RabbitMQEventPublisher.publishOrderApprovedEvent:38] - Publishing order approved event: {"orderCode":"ORDER_APPROVED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:17] [INFO] [s.w.s.OrderEventProcessor.processOrderCreatedEvent:74] - Order with ID 19 successfully created
+[2025-08-12 12:50:24] [INFO] [s.w.s.OrderEventListener.processOrderEvent:33] - Received order event: {"orderCode":"ORDER_CREATED","orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+[2025-08-12 12:50:24] [ERROR] [s.w.s.OrderEventProcessor.processOrderCreatedEvent:76] - Insufficient stock for products: {OrderItemDTO[productId=45, quantity=2, price=608]=1->2}
+[2025-08-12 12:50:24] [INFO] [s.w.s.RabbitMQEventPublisher.publishOrderRejectedEvent:84] - Publishing order rejected event: {"orderCode":"ORDER_REJECTED","errorMessages":[{"errorCode":"NOT_ENOUGH_STOCK","productId":45,"availableStock":1,"requestedStock":2}],"orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+[2025-08-12 12:50:24] [INFO] [s.w.s.RabbitMQEventPublisher.publishOrderRejectedEvent:90] - Successfully published order rejected event: {"orderCode":"ORDER_REJECTED","errorMessages":[{"errorCode":"NOT_ENOUGH_STOCK","productId":45,"availableStock":1,"requestedStock":2}],"orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+[2025-08-12 12:50:24] [INFO] [s.w.s.OrderEventListener.processOrderEvent:33] - Received order event: {"orderCode":"ORDER_CREATED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+[2025-08-12 12:50:24] [INFO] [s.w.s.i.OrderService.createOrders:70] - Order saved for product: 46, stock reduced from 5 to 0
+[2025-08-12 12:50:24] [INFO] [s.w.s.RabbitMQEventPublisher.publishOrderApprovedEvent:38] - Publishing order approved event: {"orderCode":"ORDER_APPROVED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+[2025-08-12 12:50:24] [INFO] [s.w.s.OrderEventProcessor.processOrderCreatedEvent:74] - Order with ID 21 successfully created
+[2025-08-12 12:50:24] [INFO] [s.w.s.OrderEventListener.processOrderEvent:33] - Received order event: {"orderCode":"ORDER_CREATED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+[2025-08-12 12:50:24] [INFO] [s.w.s.i.OrderService.createOrders:70] - Order saved for product: 49, stock reduced from 100 to 98
+[2025-08-12 12:50:24] [INFO] [s.w.s.RabbitMQEventPublisher.publishOrderApprovedEvent:38] - Publishing order approved event: {"orderCode":"ORDER_APPROVED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+[2025-08-12 12:50:24] [INFO] [s.w.s.OrderEventProcessor.processOrderCreatedEvent:74] - Order with ID 23 successfully created
+[2025-08-12 12:50:24] [INFO] [s.w.s.OrderEventListener.processOrderEvent:33] - Received order event: {"orderCode":"ORDER_CREATED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:24] [INFO] [s.w.s.i.OrderService.createOrders:70] - Order saved for product: 724626964, stock reduced from 764 to 763
+[2025-08-12 12:50:24] [INFO] [s.w.s.RabbitMQEventPublisher.publishOrderApprovedEvent:38] - Publishing order approved event: {"orderCode":"ORDER_APPROVED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:24] [INFO] [s.w.s.OrderEventProcessor.processOrderCreatedEvent:74] - Order with ID 25 successfully created
+[2025-08-12 12:50:24] [INFO] [s.w.s.OrderEventListener.processOrderEvent:33] - Received order event: {"orderCode":"ORDER_CANCELLED","orderId":26,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:24] [WARN] [s.w.s.i.OrderService.updateOrderStatusByExternalId:112] - Order with external ID 26 not found
+[2025-08-12 12:50:24] [ERROR] [s.w.s.OrderEventListener.processOrderEvent:36] - Unexpected error processing message: Error while updating order status: Order with ID 26 not foundsdb.warehouse.ex.OrderNotFoundException: Error while updating order status: Order with ID 26 not found
+[2025-08-12 12:50:25] [INFO] [s.w.s.OrderEventListener.processOrderEvent:33] - Received order event: {"orderCode":"ORDER_CANCELLED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+[2025-08-12 12:50:25] [INFO] [s.w.s.i.OrderService.updateOrderStatusByExternalId:121] - Orders with external ID 21 status updated to CANCELLED
+[2025-08-12 12:50:25] [INFO] [s.w.s.OrderEventProcessor.processOrderCancelledEvent:51] - Order id = 21 is succesfully cancelled

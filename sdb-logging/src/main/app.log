@@ -1,0 +1,124 @@
+2025-08-12 12:43:21 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-12 12:43:21 [main] INFO  sdb.logging.LogCollector - Starting LogCollector using Java 21.0.8 with PID 19468 (C:\Users\sents\IdeaProjects\demo-application\sdb-logging\build\classes\java\main started by sents in C:\Users\sents\IdeaProjects\demo-application)
+2025-08-12 12:43:21 [main] INFO  sdb.logging.LogCollector - The following 1 profile is active: "default"
+2025-08-12 12:43:22 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2025-08-12 12:43:22 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-127.0.0.1-8082"]
+2025-08-12 12:43:22 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-12 12:43:22 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-08-12 12:43:22 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-12 12:43:22 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 810 ms
+2025-08-12 12:43:22 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-127.0.0.1-8082"]
+2025-08-12 12:43:22 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2025-08-12 12:43:22 [main] INFO  sdb.logging.LogCollector - Started LogCollector in 1.564 seconds (process running for 1.793)
+2025-08-12 12:44:14 [http-nio-127.0.0.1-8082-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-12 12:44:14 [http-nio-127.0.0.1-8082-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-12 12:44:14 [http-nio-127.0.0.1-8082-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-12 12:44:14 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Product with id = 724626964 is not available
+2025-08-12 12:44:14 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+2025-08-12 12:46:08 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+2025-08-12 12:46:08 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Product with id = 724626964 is not available
+2025-08-12 12:46:50 [http-nio-127.0.0.1-8082-exec-10] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+2025-08-12 12:47:06 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Product with id = 724626964 is not available
+2025-08-12 12:47:20 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+2025-08-12 12:47:51 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Product with id = 724626964 is not available
+2025-08-12 12:49:08 [http-nio-127.0.0.1-8082-exec-9] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+2025-08-12 12:49:49 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Product with id = 724626964 is not available
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-10] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":27,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - Order items created for order ID = OrderEntity{orderId=19, userId=27, status=PENDING, createdAt=2025-08-12T12:50:17.090872, orderItemsCount=1}
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-8] INFO  sdb.logging.service.LogServiceImpl - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_APPROVED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Order with ID 19 has been approved
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-9] INFO  sdb.logging.service.LogServiceImpl - Changing order id = 19 status from PENDING to APPROVED
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_CREATED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Order saved for product: 724626964, stock reduced from 765 to 764
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Publishing order approved event: {"orderCode":"ORDER_APPROVED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:17 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Order with ID 19 successfully created
+2025-08-12 12:50:23 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Starting register process for user {"username":"tl_shon.abshire_9029","password":"16c3y7g6u3d7ytp","firstName":"Sal","lastName":"Hand","age":22}
+2025-08-12 12:50:23 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Successfully registered user id = 33
+2025-08-12 12:50:23 [http-nio-127.0.0.1-8082-exec-10] INFO  sdb.logging.service.LogServiceImpl - Delete user id = 31
+2025-08-12 12:50:23 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Get user id = 30
+2025-08-12 12:50:23 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - User id = 31 deleted by yustalius (admin: true)
+2025-08-12 12:50:23 [http-nio-127.0.0.1-8082-exec-8] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":28,"items":[{"productId":45,"quantity":2,"price":608}]}
+2025-08-12 12:50:23 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":29,"items":[{"productId":46,"quantity":5,"price":136}]}
+2025-08-12 12:50:23 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Get user id = 33
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-9] INFO  sdb.logging.service.LogServiceImpl - Order items created for order ID = OrderEntity{orderId=20, userId=28, status=PENDING, createdAt=2025-08-12T12:50:23.960576, orderItemsCount=1}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Order items created for order ID = OrderEntity{orderId=21, userId=29, status=PENDING, createdAt=2025-08-12T12:50:23.963044, orderItemsCount=1}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-10] INFO  sdb.logging.service.LogServiceImpl - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Deleting product with id 47
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-8] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_REJECTED","errorMessages":[{"errorCode":"NOT_ENOUGH_STOCK","productId":45,"availableStock":1,"requestedStock":2}],"orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Order 20 has been rejected: [ErrorMessage[errorCode=NOT_ENOUGH_STOCK, description=null, productId=45, availableStock=1, requestedStock=2]]
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Changing order id = 20 status from PENDING to REJECTED
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-9] INFO  sdb.logging.service.LogServiceImpl - Getting product with id 724626964
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Saved 1 reasons for rejecting order 20
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Order with ID 20 has been rejected
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Get user id = 31
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-10] WARN  sdb.logging.service.LogServiceImpl - User not found Not found user productId = 31
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Order with ID 21 has been approved
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_APPROVED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-8] INFO  sdb.logging.service.LogServiceImpl - Changing order id = 21 status from PENDING to APPROVED
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Getting product with id 47
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Getting product with id 48
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-9] WARN  sdb.logging.service.LogServiceImpl - Error while getting product: Product with ID 47 not found
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":34,"items":[{"productId":49,"quantity":2,"price":177}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Getting product with id 724626964
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Order items created for order ID = OrderEntity{orderId=23, userId=34, status=PENDING, createdAt=2025-08-12T12:50:24.329695, orderItemsCount=1}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-10] INFO  sdb.logging.service.LogServiceImpl - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - Get user id = 35
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-8] INFO  sdb.logging.service.LogServiceImpl - Creating product {"productName":"Duvel blue Lime Leaves","description":"olive","price":596}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_CREATED","orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] ERROR sdb.logging.service.LogServiceImpl - Insufficient stock for products: {OrderItemDTO[productId=45, quantity=2, price=608]=1->2}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Publishing order rejected event: {"orderCode":"ORDER_REJECTED","errorMessages":[{"errorCode":"NOT_ENOUGH_STOCK","productId":45,"availableStock":1,"requestedStock":2}],"orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Successfully published order rejected event: {"orderCode":"ORDER_REJECTED","errorMessages":[{"errorCode":"NOT_ENOUGH_STOCK","productId":45,"availableStock":1,"requestedStock":2}],"orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_CREATED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Order saved for product: 46, stock reduced from 5 to 0
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Publishing order approved event: {"orderCode":"ORDER_APPROVED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Order with ID 21 successfully created
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_CREATED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Order saved for product: 49, stock reduced from 100 to 98
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Order with ID 23 has been approved
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-9] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_APPROVED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Getting all items
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Changing order id = 23 status from PENDING to APPROVED
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Publishing order approved event: {"orderCode":"ORDER_APPROVED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Order with ID 23 successfully created
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Get user orders userId = 30
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-10] INFO  sdb.logging.service.LogServiceImpl - Updating user id = 36, {"id":null,"firstName":"Roma","lastName":"Wehner","age":93}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - Get user id = 37
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-8] INFO  sdb.logging.service.LogServiceImpl - Succesfully updated user id = 36
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Creating order: {"userId":38,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-9] INFO  sdb.logging.service.LogServiceImpl - Order items created for order ID = OrderEntity{orderId=25, userId=38, status=PENDING, createdAt=2025-08-12T12:50:24.602384, orderItemsCount=1}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_APPROVED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Order with ID 25 has been approved
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Changing order id = 25 status from PENDING to APPROVED
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-10] INFO  sdb.logging.service.LogServiceImpl - Getting product with id 724626964
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - Get user id = 36
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-8] INFO  sdb.logging.service.LogServiceImpl - Get user id = 39
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Getting product with id 724626964
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Updating order productId = 26 status to CANCELLED
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-9] INFO  sdb.logging.service.LogServiceImpl - Changing order id = 26 status from PENDING to CANCELLED
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-2] INFO  sdb.logging.service.LogServiceImpl - Successfully published order cancellation event: {"orderCode":"ORDER_CANCELLED","orderId":26,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-5] INFO  sdb.logging.service.LogServiceImpl - Get user orders userId = 39
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-6] INFO  sdb.logging.service.LogServiceImpl - Get order productId = 26
+2025-08-12 12:50:24 [http-nio-127.0.0.1-8082-exec-4] INFO  sdb.logging.service.LogServiceImpl - Get order productId = 27
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-7] INFO  sdb.logging.service.LogServiceImpl - Updating order productId = 21 status to CANCELLED
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-10] INFO  sdb.logging.service.LogServiceImpl - Get order productId = 20
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-8] INFO  sdb.logging.service.LogServiceImpl - Changing order id = 21 status from APPROVED to CANCELLED
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-1] INFO  sdb.logging.service.LogServiceImpl - Successfully published order cancellation event: {"orderCode":"ORDER_CANCELLED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_CREATED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Order saved for product: 724626964, stock reduced from 764 to 763
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Publishing order approved event: {"orderCode":"ORDER_APPROVED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Order with ID 25 successfully created
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_CANCELLED","orderId":26,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] WARN  sdb.logging.service.LogServiceImpl - Order with external ID 26 not found
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] ERROR sdb.logging.service.LogServiceImpl - Unexpected error processing message: Error while updating order status: Order with ID 26 not foundsdb.warehouse.ex.OrderNotFoundException: Error while updating order status: Order with ID 26 not found
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Received order event: {"orderCode":"ORDER_CANCELLED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Orders with external ID 21 status updated to CANCELLED
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-3] INFO  sdb.logging.service.LogServiceImpl - Order id = 21 is succesfully cancelled
+2025-08-12 12:50:25 [http-nio-127.0.0.1-8082-exec-9] INFO  sdb.logging.service.LogServiceImpl - Get order productId = 23

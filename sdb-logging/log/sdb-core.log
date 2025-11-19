@@ -1,0 +1,83 @@
+[2025-08-12 12:44:14] [INFO] [s.c.c.GlobalExceptionHandler.handleProductNotAvailableException:97] - Product with id = 724626964 is not available
+[2025-08-12 12:44:14] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+[2025-08-12 12:46:08] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+[2025-08-12 12:46:08] [INFO] [s.c.c.GlobalExceptionHandler.handleProductNotAvailableException:97] - Product with id = 724626964 is not available
+[2025-08-12 12:46:34] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+[2025-08-12 12:47:06] [INFO] [s.c.c.GlobalExceptionHandler.handleProductNotAvailableException:97] - Product with id = 724626964 is not available
+[2025-08-12 12:47:20] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+[2025-08-12 12:47:51] [INFO] [s.c.c.GlobalExceptionHandler.handleProductNotAvailableException:97] - Product with id = 724626964 is not available
+[2025-08-12 12:47:54] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":1,"items":[{"productId":724626964,"quantity":1,"price":100}]}
+[2025-08-12 12:49:49] [INFO] [s.c.c.GlobalExceptionHandler.handleProductNotAvailableException:97] - Product with id = 724626964 is not available
+[2025-08-12 12:50:17] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":27,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:17] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:31] - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:17] [INFO] [s.c.s.i.OrderServiceImpl.createOrderItems:188] - Order items created for order ID = OrderEntity{orderId=19, userId=27, status=PENDING, createdAt=2025-08-12T12:50:17.090872, orderItemsCount=1}
+[2025-08-12 12:50:17] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:37] - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:17] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:41] - Received order event: {"orderCode":"ORDER_APPROVED","orderId":19,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:17] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:50] - Order with ID 19 has been approved
+[2025-08-12 12:50:17] [INFO] [s.c.s.i.OrderServiceImpl.updateStatus:65] - Changing order id = 19 status from PENDING to APPROVED
+[2025-08-12 12:50:23] [INFO] [s.c.s.i.AuthServiceImpl.register:37] - Starting register process for user {"username":"tl_shon.abshire_9029","password":"16c3y7g6u3d7ytp","firstName":"Sal","lastName":"Hand","age":22}
+[2025-08-12 12:50:23] [INFO] [s.c.c.AuthController.register:49] - Successfully registered user id = 33
+[2025-08-12 12:50:23] [INFO] [s.c.c.UserController.delete:57] - Delete user id = 31
+[2025-08-12 12:50:23] [INFO] [s.c.c.UserController.getById:40] - Get user id = 30
+[2025-08-12 12:50:23] [INFO] [s.c.s.i.UserServiceImpl.delete:68] - User id = 31 deleted by yustalius (admin: true)
+[2025-08-12 12:50:23] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":28,"items":[{"productId":45,"quantity":2,"price":608}]}
+[2025-08-12 12:50:23] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":29,"items":[{"productId":46,"quantity":5,"price":136}]}
+[2025-08-12 12:50:23] [INFO] [s.c.c.UserController.getById:40] - Get user id = 33
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.createOrderItems:188] - Order items created for order ID = OrderEntity{orderId=20, userId=28, status=PENDING, createdAt=2025-08-12T12:50:23.960576, orderItemsCount=1}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:31] - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:37] - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.createOrderItems:188] - Order items created for order ID = OrderEntity{orderId=21, userId=29, status=PENDING, createdAt=2025-08-12T12:50:23.963044, orderItemsCount=1}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:37] - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.delete:102] - Deleting product with id 47
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:31] - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:41] - Received order event: {"orderCode":"ORDER_REJECTED","errorMessages":[{"errorCode":"NOT_ENOUGH_STOCK","productId":45,"availableStock":1,"requestedStock":2}],"orderId":20,"items":[{"productId":45,"quantity":2,"price":608}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:54] - Order 20 has been rejected: [ErrorMessage[errorCode=NOT_ENOUGH_STOCK, description=null, productId=45, availableStock=1, requestedStock=2]]
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.updateStatus:65] - Changing order id = 20 status from PENDING to REJECTED
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.byId:73] - Getting product with id 724626964
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.rejectOrder:105] - Saved 1 reasons for rejecting order 20
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderEventProcessor.processOrderRejection:50] - Order with ID 20 has been rejected
+[2025-08-12 12:50:24] [INFO] [s.c.c.UserController.getById:40] - Get user id = 31
+[2025-08-12 12:50:24] [WARN] [s.c.c.GlobalExceptionHandler.handleUserNotFoundException:57] - User not found Not found user productId = 31
+[2025-08-12 12:50:24] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:50] - Order with ID 21 has been approved
+[2025-08-12 12:50:24] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:41] - Received order event: {"orderCode":"ORDER_APPROVED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.updateStatus:65] - Changing order id = 21 status from PENDING to APPROVED
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.byId:73] - Getting product with id 47
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.byId:73] - Getting product with id 48
+[2025-08-12 12:50:24] [WARN] [s.c.c.GlobalExceptionHandler.handleProductNotFoundException:67] - Error while getting product: Product with ID 47 not found
+[2025-08-12 12:50:24] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":34,"items":[{"productId":49,"quantity":2,"price":177}]}
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.byId:73] - Getting product with id 724626964
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.createOrderItems:188] - Order items created for order ID = OrderEntity{orderId=23, userId=34, status=PENDING, createdAt=2025-08-12T12:50:24.329695, orderItemsCount=1}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:31] - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:37] - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+[2025-08-12 12:50:24] [INFO] [s.c.c.UserController.getById:40] - Get user id = 35
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.add:42] - Creating product {"productName":"Duvel blue Lime Leaves","description":"olive","price":596}
+[2025-08-12 12:50:24] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:50] - Order with ID 23 has been approved
+[2025-08-12 12:50:24] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:41] - Received order event: {"orderCode":"ORDER_APPROVED","orderId":23,"items":[{"productId":49,"quantity":2,"price":177}]}
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.get:87] - Getting all items
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.updateStatus:65] - Changing order id = 23 status from PENDING to APPROVED
+[2025-08-12 12:50:24] [INFO] [s.c.c.OrderController.getByUserId:81] - Get user orders userId = 30
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.UserServiceImpl.update:73] - Updating user id = 36, {"id":null,"firstName":"Roma","lastName":"Wehner","age":93}
+[2025-08-12 12:50:24] [INFO] [s.c.c.UserController.getById:40] - Get user id = 37
+[2025-08-12 12:50:24] [INFO] [s.c.c.UserController.update:76] - Succesfully updated user id = 36
+[2025-08-12 12:50:24] [INFO] [s.c.c.OrderController.add:49] - Creating order: {"userId":38,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:37] - Successfully published order creation event: {"orderCode":"ORDER_CREATED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.createOrderItems:188] - Order items created for order ID = OrderEntity{orderId=25, userId=38, status=PENDING, createdAt=2025-08-12T12:50:24.602384, orderItemsCount=1}
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCreatedEvent:31] - Publishing order creation event: {"orderCode":"ORDER_CREATED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:41] - Received order event: {"orderCode":"ORDER_APPROVED","orderId":25,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:24] [INFO] [s.c.s.l.OrderEventListener.processOrderEvent:50] - Order with ID 25 has been approved
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.updateStatus:65] - Changing order id = 25 status from PENDING to APPROVED
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.byId:73] - Getting product with id 724626964
+[2025-08-12 12:50:24] [INFO] [s.c.c.UserController.getById:40] - Get user id = 36
+[2025-08-12 12:50:24] [INFO] [s.c.c.UserController.getById:40] - Get user id = 39
+[2025-08-12 12:50:24] [INFO] [s.c.c.ProductController.byId:73] - Getting product with id 724626964
+[2025-08-12 12:50:24] [INFO] [s.c.c.OrderController.updateStatus:66] - Updating order productId = 26 status to CANCELLED
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.OrderServiceImpl.updateStatus:65] - Changing order id = 26 status from PENDING to CANCELLED
+[2025-08-12 12:50:24] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCancelledEvent:53] - Successfully published order cancellation event: {"orderCode":"ORDER_CANCELLED","orderId":26,"items":[{"productId":724626964,"quantity":1,"price":200}]}
+[2025-08-12 12:50:24] [INFO] [s.c.c.OrderController.getByUserId:81] - Get user orders userId = 39
+[2025-08-12 12:50:24] [INFO] [s.c.c.OrderController.getById:95] - Get order productId = 26
+[2025-08-12 12:50:24] [INFO] [s.c.c.OrderController.getById:95] - Get order productId = 27
+[2025-08-12 12:50:25] [INFO] [s.c.c.OrderController.updateStatus:66] - Updating order productId = 21 status to CANCELLED
+[2025-08-12 12:50:25] [INFO] [s.c.c.OrderController.getById:95] - Get order productId = 20
+[2025-08-12 12:50:25] [INFO] [s.c.s.i.OrderServiceImpl.updateStatus:65] - Changing order id = 21 status from APPROVED to CANCELLED
+[2025-08-12 12:50:25] [INFO] [s.c.s.i.RabbitMQEventPublisher.publishOrderCancelledEvent:53] - Successfully published order cancellation event: {"orderCode":"ORDER_CANCELLED","orderId":21,"items":[{"productId":46,"quantity":5,"price":136}]}
+[2025-08-12 12:50:25] [INFO] [s.c.c.OrderController.getById:95] - Get order productId = 23

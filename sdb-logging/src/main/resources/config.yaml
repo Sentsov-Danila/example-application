@@ -1,0 +1,10 @@
+sql:
+  postgres-url: "jdbc:postgresql://127.0.0.1:5432/postgres"
+  postgres-username: "postgres"
+  postgres-password: 1234
+
+logging:
+  log-file-path: "sdb-logging/log/sdb.log"
+  core-log-file-path: "sdb-logging/log/sdb-core.log"
+  wh-log-file-path: "sdb-logging/log/sdb-wh.log"
+  rabbit-log-file-path: "sdb-logging/log/sdb-rabbit.log"
